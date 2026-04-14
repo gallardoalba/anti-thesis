@@ -1,6 +1,6 @@
-Introductory slides to dialectical logic, and its application to the life sciences. It intended to illustrate an approach to biology that emphasizes the relationship between the organism, its development and the environment, providing an alternative view to that offered by mechanistic and reductionist paradigms.
+Introductory slides to dialectical logic, and its application to the life sciences. It intended to illustrate an approach to biology that emphasizes the relationship between the organism, its development and the environment, providing an alternative view to that offered by mechanistic and reductionist paradigms [[link](https://gallardoalba.github.io/anti-thesis/)].
 
-Dedicated to all those who showed no interest in this work.
+Dedicated to the Bioinformatics Group Freiburg,  who showed no interest in this work.
 
 ### References
 
